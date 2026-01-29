@@ -1,0 +1,104 @@
+/* Header.css - Enhanced Modern Design (now part of HomePage) */
+
+.main-header {
+  position: relative; /* For background image positioning */
+  background: url('https://images.unsplash.com/photo-1544717305-27a3c3016462?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+  padding: 120px 20px; /* More vertical padding for a grander feel */
+  color: #ffffff; /* White text for contrast on dark background */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 500px; /* Minimum height for the header */
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15); /* Soft shadow at the bottom */
+}
+
+/* Overlay for better text readability */
+.main-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6); /* Darker overlay */
+  z-index: 1;
+}
+
+.header-content {
+  position: relative;
+  z-index: 2; /* Ensure content is above the overlay */
+  max-width: 900px; /* Limit content width */
+  margin: 0 auto;
+}
+
+.site-title {
+  font-size: 4.5em; /* Larger, more impactful title */
+  margin-bottom: 15px;
+  font-weight: 800; /* Extra bold */
+  color: #ffffff; /* White color for title */
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4); /* Subtle text shadow */
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.site-tagline {
+  font-size: 1.8em; /* Larger, more prominent tagline */
+  color: rgba(255, 255, 255, 0.9); /* Slightly off-white for subtitle */
+  margin-bottom: 40px; /* More space before CTA */
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* CTA button styling (using global .cta-button, but can customize if needed) */
+/* .cta-button { ... (styles from App.css) } */
+
+/* Responsive Adjustments */
+@media (max-width: 1200px) {
+  .site-title {
+    font-size: 4em;
+  }
+  .site-tagline {
+    font-size: 1.6em;
+  }
+}
+
+@media (max-width: 992px) {
+  .main-header {
+    padding: 100px 20px;
+    min-height: 450px;
+  }
+  .site-title {
+    font-size: 3.5em;
+  }
+  .site-tagline {
+    font-size: 1.4em;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-header {
+    padding: 80px 15px;
+    min-height: 400px;
+  }
+  .site-title {
+    font-size: 2.8em;
+  }
+  .site-tagline {
+    font-size: 1.2em;
+  }
+  .cta-button {
+    padding: 12px 25px;
+    font-size: 1em;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-title {
+    font-size: 2.2em;
+  }
+  .site-tagline {
+    font-size: 1em;
+  }
+}

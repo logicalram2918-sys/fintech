@@ -1,0 +1,111 @@
+/* App.css - Global Layout & Page Container */
+
+/* Basic App container styling */
+.App {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--bg-light);
+}
+
+/* Call-to-Action Button Styling (universal) */
+.cta-button {
+  display: inline-block;
+  padding: 16px 40px; /* Larger padding */
+  font-size: 1.15em; /* Slightly larger font */
+  font-weight: 700; /* Bolder */
+  border: none;
+  border-radius: 50px;
+  background-color: var(--primary-blue);
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Stronger, deeper shadow */
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); /* Smoother transition */
+}
+
+.cta-button:hover {
+  background-color: #004799; /* Darker blue on hover */
+  transform: translateY(-5px) scale(1.03); /* More pronounced lift and scale */
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35); /* Deeper shadow on hover */
+}
+
+/* Main Content Area */
+.app-main-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%; /* Ensure it takes full width */
+  padding-bottom: 40px; /* Space before footer */
+}
+
+/* New Page Container style for all page components */
+.page-container {
+  width: 100%;
+  max-width: 1200px; /* Consistent max width for content */
+  margin: 0 auto; /* Center the container */
+  padding: 60px 20px; /* Default padding for pages */
+  box-sizing: border-box; /* Include padding in element's total width and height */
+}
+
+/* Page titles and subtitles inside page containers */
+.page-title {
+  font-size: 2.8em;
+  color: var(--primary-blue);
+  margin-bottom: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.page-subtitle {
+  font-size: 1.2em;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto 60px auto;
+  line-height: 1.6;
+  text-align: center;
+}
+
+
+/* Footer Styling (No changes needed, but included for completeness) */
+.app-footer {
+  background-color: #2c3e50; /* Darker, more professional footer background */
+  color: #ecf0f1; /* Lighter text for contrast */
+  padding: 30px 20px; /* More padding */
+  font-size: 0.9em;
+  border-top: 1px solid #3d5162;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05); /* Subtle shadow above footer */
+}
+
+/* Global color variables (ensure these are in index.css for global access) */
+/*
+:root {
+  --primary-blue: #007bff;
+  --secondary-gold: #FFD700;
+  --text-dark: #333;
+  --text-heading: #2c3e50;
+  --bg-light: #f4f7f6;
+  --border-light: #e0e0e0;
+}
+*/
+
+/* Responsive Adjustments - App.css related */
+@media (max-width: 768px) {
+  .cta-button {
+    padding: 12px 25px;
+    font-size: 1em;
+  }
+  .page-container {
+    padding: 40px 15px;
+  }
+  .page-title {
+    font-size: 2.2em;
+  }
+  .page-subtitle {
+    font-size: 1em;
+  }
+}

@@ -1,0 +1,183 @@
+/* AboutUsSection.css */
+
+.about-us-section {
+  padding: 80px 20px;
+  background-color: #f4f7f6; /* Consistent light background */
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.about-us-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Reusing section-title and section-subtitle */
+.about-us-section .section-title {
+  font-size: 2.8em;
+  color: var(--primary-blue);
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.about-us-section .section-subtitle {
+  font-size: 1.2em;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto 60px auto;
+  line-height: 1.6;
+}
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap; /* Allows wrapping on smaller screens */
+  gap: 40px; /* Space between text and image */
+  align-items: center; /* Vertically align items */
+  margin-bottom: 60px;
+  text-align: left; /* Align text within its container */
+}
+
+.about-text {
+  flex: 2; /* Takes more space */
+  min-width: 300px; /* Ensures it doesn't get too narrow */
+}
+
+.about-text p {
+  font-size: 1.1em;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.about-image {
+  flex: 1; /* Takes less space */
+  min-width: 250px; /* Ensures image isn't too small */
+  text-align: center; /* Center image within its flex item */
+}
+
+.about-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.about-image img:hover {
+  transform: scale(1.02);
+}
+
+.vision-mission-values {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+}
+
+.value-block {
+  flex: 1;
+  min-width: 280px;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  border-left: 5px solid var(--primary-blue); /* Accent border */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.value-block:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.value-block h3 {
+  font-size: 1.8em;
+  color: var(--primary-blue);
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.value-block p {
+  font-size: 1em;
+  color: #666;
+  line-height: 1.6;
+}
+
+.core-values-list {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.core-values-list h3 {
+  font-size: 2em;
+  color: var(--text-heading);
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.core-values-list ul {
+  list-style: none; /* Remove default bullet points */
+  padding: 0;
+}
+
+.core-values-list li {
+  font-size: 1.1em;
+  color: #444;
+  margin-bottom: 15px;
+  line-height: 1.6;
+  position: relative;
+  padding-left: 30px; /* Space for custom bullet */
+}
+
+.core-values-list li::before {
+  content: '✓'; /* Custom checkmark bullet */
+  color: var(--primary-blue);
+  font-weight: bold;
+  font-size: 1.3em;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.core-values-list li span {
+  font-weight: 600; /* Bold the value name */
+  color: var(--text-heading);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-image {
+    order: -1; /* Move image above text on smaller screens */
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-us-section {
+    padding: 60px 15px;
+  }
+  .vision-mission-values {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .value-block {
+    min-width: unset;
+  }
+  .core-values-list {
+    padding: 30px;
+  }
+  .core-values-list li {
+    font-size: 1em;
+  }
+}
